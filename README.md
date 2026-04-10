@@ -29,6 +29,7 @@ int main() {
 ~~~
 
 Задание 2
+
 ~~~
 #include <iostream>
 
@@ -52,7 +53,9 @@ int main() {
     return 0;
 }
 ~~~
+
 Задание 3
+
 ~~~
 #include <iostream>
 
@@ -74,7 +77,9 @@ int main() {
     return 0;
 }
 ~~~
+
 Задание 4
+
 ~~~
 #include <iostream>
 
@@ -102,7 +107,9 @@ int main() {
     return 0;
 }
 ~~~
+
 Задание 5
+
 ~~~
 #include <iostream>
 
@@ -126,7 +133,9 @@ int main() {
     return 0;
 }
 ~~~
+
 Задание 6
+
 ~~~
 #include <iostream>
 
@@ -148,7 +157,9 @@ int main() {
     return 0;
 }
 ~~~
+
 Задание 7
+
 ~~~
 #include <iostream>
 
@@ -168,7 +179,9 @@ int main() {
     return 0;
 }
 ~~~
+
 Задание 8
+
 ~~~
 #include <iostream>
 
